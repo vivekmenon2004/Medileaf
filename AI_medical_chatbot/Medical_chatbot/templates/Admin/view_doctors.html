@@ -1,0 +1,58 @@
+{% extends 'Admin/common.html' %}
+{% load static %}
+{% block header %}
+<br><br><br><br><br><br>
+
+<section class="space-pb mt-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 text-center">
+                <div class="section-title center-divider mb-5">
+                    <span>Team of professional</span>
+                    <h2>Registered Doctors!</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3 col-md-6 mb-lg-0 mb-4">
+                <!-- team-01 START -->
+                {% for i in view %}
+                <div class="team team-style-02">
+                    <div class="team-image">
+                        <img class="img-fluid b-radius-bottom-none" src="/static/media/{{i.image}}" alt="">
+                    </div>
+                    <div class="team-detail b-radius-top-none">
+                        <span class="team-label">Doctor</span>
+                        <h4 class="team-title"><a href="">Dr.{{i.name}}</a></h4>
+                        <span class="team-phone">+91 - {{i.phone}}</span>
+                        <span class="team-email">{{i.email}}</span>
+                        <span class="team-email">{{i.specialization}}</span>
+                        <span class="team-email">{{i.address}}</span>
+                        <!-- <span class="team-email">Hello{{i.loginid.is_active}}</span> -->
+
+                        <!-- <br> -->
+                        {% if i.loginid.is_active == 0 %}
+                        <a href="/approve_doctor?did={{i.loginid_id}}">Approve</a>&nbsp;&nbsp; <a
+                            href="/reject_doctor?did={{i.loginid_id}}" style="color: brown;">Reject</a><br>
+
+                        {% elif i.loginid.is_active == 1 %}
+
+                        <a>Approved</a>
+                        +
+                        {% else %}
+
+                        {% endif %}
+                    </div><br>
+                    <a class="icon-btn" href="#"><i class="fas fa-plus"></i></a>
+                </div>
+                <!-- team-01 END -->
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+
+
+{% endblock %}

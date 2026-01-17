@@ -1,0 +1,78 @@
+{% extends 'common.html' %}
+{% load static %}
+{% block header %}
+<!--=================================
+    banner -->
+
+<!--=================================
+    login -->
+<section class="space-ptb">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-xl-7 col-lg-9 col-md-10">
+        <div class="login-form">
+          <!-- Register form -->
+          <form method="post" enctype="multipart/form-data">
+            {% csrf_token %} 
+            <h3 class="mb-4 text-center text-primary"><b>Register as User</b></h3><br>
+            <div class="row align-items-center">
+              <div class="mb-3 col-md-12">
+                <input type="text" class="form-control" placeholder="Username" name="name" required>
+              </div>
+              <div class="mb-3 col-md-12">
+                <input type="email" class="form-control" id="email" placeholder="Email" name="email" required>
+              </div>
+              <div class="mb-3 col-md-12">
+                <input type="text" class="form-control" placeholder="Mobile number" name="phone" required pattern="[6789][0-9]{9}"
+                  maxlength="10" minlength="10">
+              </div>
+              <div class="mb-3 col-md-12">
+                <label for="">Profile Image</label>
+                <input type="file" class="form-control" placeholder="Mobile number" required name="image">
+              </div>
+              <div class="mb-3 col-md-12">
+                <input type="password" class="form-control" id="inputPassword" name="password" placeholder="Password" required
+                  pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                  title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters">
+              </div>
+              <div class="mb-3 col-md-12">
+                <textarea name="address" id="" cols="30" rows="4" class="form-control" placeholder="Address"
+                  required></textarea>
+              </div>
+              <div class="col-sm-12 mb-0">
+                <center><button type="submit" class="btn btn-outline-primary my-3 my-sm-0">Sign up</button><br><br>
+                  <span class="ms-3">Already Registered ? <a href="/log">Click here to login</a></span>
+                </center>
+              </div>
+            </div>
+          </form>
+          <!-- Register form -->
+
+          <!-- login-social START -->
+          <div class="login-social-media">
+            <div class="mb-4 d-block text-center"><b class="bg-white pl-2 pr-2 d-block">Login or Sign up as</b></div>
+            <form class="row">
+              <div class="col-sm-6">
+                <a class="btn facebook-bg social-bg-hover d-block mb-3" href="/pharmacist_reg"><span><img
+                      src="/static/images/pill-jar.png" width="20px" alt=""> Pharmacist</span></a>
+              </div>
+              <div class="col-sm-6">
+                <a class="btn twitter-bg social-bg-hover d-block mb-3" href="/doctor_reg"><span><img
+                      src="/static/images/doctor.png" width="20px" alt="">Doctor</span></a>
+              </div>
+
+            </form>
+          </div>
+          <!-- login-social END -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--=================================
+    Contact-info -->
+
+<!--=================================
+    footer -->
+
+{% endblock %}

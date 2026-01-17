@@ -1,0 +1,95 @@
+{% extends 'common.html' %}
+{% load static %}
+{% block header %}
+<!--=================================
+    banner -->
+
+<!--=================================
+    login -->
+<section class="space-ptb">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-xl-7 col-lg-9 col-md-10">
+        <div class="login-form">
+          <!-- Register form -->
+          <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            <h3 class="mb-4 text-center text-primary"><b>Register as Pharmacist</b></h3><br>
+            <div class="row align-items-center">
+              <div class="mb-3 col-md-12">
+                <input type="text" class="form-control" placeholder="Username" required name="username">
+              </div>
+              <div class="mb-3 col-md-12">
+                <input type="email" class="form-control" id="email" placeholder="Email" required name="email">
+              </div>
+              <div class="mb-3 col-md-12">
+                <input type="text" class="form-control" placeholder="Mobile number" required pattern="[6789][0-9]{9}"
+                  maxlength="10" minlength="10" name="mobile_number">
+              </div>
+              <div class="mb-3 col-md-12">
+                <label for="">Profile Image</label>
+                <input type="file" class="form-control" placeholder="Mobile number" required name="image">
+              </div>
+              <div class="mb-3 col-md-12">
+                <input type="password" class="form-control" id="inputPassword" placeholder="Password" required
+                  pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                  title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters"
+                  name="password">
+              </div>
+              <div class="mb-3 col-md-12">
+                <textarea name="address" id="" cols="30" rows="4" class="form-control" placeholder="Address"
+                  required></textarea>
+              </div>
+              <!-- Additional fields for pharmacist registration -->
+              <div class="mb-3 col-md-12">
+                <input type="text" class="form-control" placeholder="Doctor License Number" required
+                  name="medical_license_number" pattern="[A-Za-z0-9]{10}"
+                  title="The license number must be 10 characters long and contain only letters and numbers."
+                  maxlength="10" minlength="10">
+              </div>
+
+              <div class="mb-3 col-md-12">
+                <input type="text" class="form-control" placeholder="Pharmacy Name" required name="Pharmacy_Name">
+              </div>
+              <!-- End of additional pharmacist registration fields -->
+
+              <div class="col-sm-12 mb-0">
+                <center>
+                  <button type="submit" class="btn btn-outline-primary my-3 my-sm-0">Sign up</button><br><br>
+                  <span class="ms-3">Already Registered? <a href="/log">Click here to login</a></span>
+                </center>
+              </div>
+            </div>
+          </form>
+
+
+          <!-- Register form -->
+
+          <!-- login-social START -->
+          <div class="login-social-media">
+            <div class="mb-4 d-block text-center"><b class="bg-white pl-2 pr-2 d-block">Login or Sign up as</b></div>
+            <form class="row">
+              <div class="col-sm-6">
+                <a class="btn instagram-bg social-bg-hover d-block mb-3 mb-sm-0" href="/user_reg"><span><img
+                      src="/static/images/client.png" width="20px" alt=""> User</span></a>
+              </div>
+              <div class="col-sm-6">
+                <a class="btn twitter-bg social-bg-hover d-block mb-3" href="/doctor_reg"><span><img
+                      src="/static/images/doctor.png" width="20px" alt="">Doctor</span></a>
+              </div>
+
+            </form>
+          </div>
+          <!-- login-social END -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--=================================
+    Contact-info -->
+
+<!--=================================
+    footer -->
+
+{% endblock %}

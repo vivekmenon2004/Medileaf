@@ -1,0 +1,66 @@
+{% extends 'User/common.html' %}
+{% load static %}
+{% block header %}
+
+<br><br><br><br><br>
+
+<section class="space-ptb bg-holder">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2"></div>
+
+            <div class="col-lg-8 mb-4 mb-lg-0">
+                <div class="cart-table">
+                    <div class="table-responsive">
+                        <center>
+                            <table class="table table-bordered" width="100%">
+                                <thead>
+                                    <tr>
+                                        <th class="product-remove">#</th>
+                                        <th class="product-thumbnail">Image</th>
+                                        <th class="product-name">Product</th>
+                                        <th class="product-price">Price</th>
+                                        <th class="product-quantity">Quantity</th>
+                                        <th class="product-subtotal">Subtotal</th>
+                                        <th class="product-action">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for i in view %}
+                                    <tr>
+                                        <td class="product-remove">{{ forloop.counter }}</td>
+                                        <td class="product-thumbnail">
+                                            <a href="#"><img src="/static/media/{{i.pid.image}}" alt="" width="50"></a>
+                                        </td>
+                                        <td class="product-name">{{i.pid.name}}</td>
+                                        <td class="product-price">${{i.price}}</td>
+                                        <td class="product-quantity">{{i.pid.qty}}</td>
+                                        <td class="product-subtotal">
+                                            ${{i.price|floatformat:2}}
+                                        </td>
+                                        <td class="product-action">
+                                            <!-- Add Order and Pay Now Buttons -->
+                                            <!-- <form method="post" action="/place_order/">
+                                                {% csrf_token %}
+                                                <input type="hidden" name="pid" value="{{i.pid.id}}">
+                                                <button type="submit" class="btn btn-success btn-sm">Order Now</button>
+                                            </form> -->
+                                            <br>
+                                            <form method="get" action="/payment/">
+                                                <input type="hidden" name="pid" value="{{i.pid.id}}">
+                                                <button type="submit" class="btn btn-primary btn-sm">Pay Now</button>
+                                            </form>
+                                        </td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </center>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

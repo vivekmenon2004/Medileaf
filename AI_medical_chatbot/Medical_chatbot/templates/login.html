@@ -1,0 +1,64 @@
+{% extends 'common.html' %}
+{% load static %}
+{% block header %}
+<!--=================================
+    banner -->
+
+<!--=================================
+    login-->
+<section class="space-ptb">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-xl-7 col-lg-9 col-md-10">
+        <div class="login-form">
+          <!-- Login form -->
+          <form method="post">
+            {% csrf_token %}
+            <h3 class="mb-4 text-center text-primary"><b>Login to your Account</b></h3><br>
+            <div class="row align-items-center">
+              <div class="mb-3 col-md-12">
+                <input type="email" class="form-control" id="email" name="email" placeholder="Email">
+              </div>
+              <div class="mb-3 col-md-12">
+                <input type="password" class="form-control" id="inputPassword" name="password" placeholder="Password">
+              </div>
+
+              <div class="mb-3 col-lg-12">
+              </div>
+              <div class="mb-3 col-sm-12 mb-0">
+                <center>
+                  <button type="submit" class="btn btn-outline-primary my-3 my-sm-0">Login Now</button><br><br>
+                  <span class="ms-3">Don’t have an account? <a>Create Account</a></span>
+                </center>
+              </div>
+            </div>
+          </form>
+          <!-- Login form -->
+          <!-- login-social START -->
+          <div class="login-social-media">
+            <div class="mb-4 d-block text-center"><b class="bg-white pl-2 pr-2 d-block">Sign up as</b></div>
+            <form class="row">
+              <div class="col-sm-6">
+                <a class="btn facebook-bg social-bg-hover d-block mb-3" href="/pharmacist_reg"><span><img src="/static/images/pill-jar.png" width="20px" alt=""> Pharmacist</span></a>
+              </div>
+              <div class="col-sm-6">
+                <a class="btn twitter-bg social-bg-hover d-block mb-3" href="/doctor_reg"><span><img src="/static/images/doctor.png" width="20px" alt="">Doctor</span></a>
+              </div>
+              <div class="col-sm-12">
+                <a class="btn instagram-bg social-bg-hover d-block mb-3 mb-sm-0" href="/user_reg"><span><img src="/static/images/client.png" width="20px" alt=""> User</span></a>
+              </div>
+              
+            </form>
+          </div>
+          <!-- login-social END -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--=================================
+    Contact-info -->
+
+<!--=================================
+    footer -->
+{% endblock %}

@@ -1,0 +1,60 @@
+{% extends 'User/common.html' %}
+{% load static %}
+{% block header %}
+
+
+
+<section class="space-ptb">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="section-title center-divider text-center">
+                    <span>Check out our</span>
+                    <h2>Products</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <!-- Blog-01 START -->
+            {% for i in view %}
+            <form method="post">
+                {% csrf_token %}
+                <div class="col-lg-4 col-md-6">
+                    <div class="blog-post blog-post-01">
+                        <div class="blog-post-image mb-4">
+                            <img class="img-fluid" src="/static/media/{{i.image}}" alt="">
+                        </div>
+                        <div class="blog-post-content py-0">
+                            <div class="blog-post-details">
+                                <center>
+                                    <h6 class="blog-post-title"><a href="blog-detail.html">{{i.uid.name}}</a></h6>
+                                    <div class="blog-post-meta">
+                                        <h2>&nbsp;&nbsp;&nbsp;{{i.name}}</h2>
+                                    </div>
+                                    <div class="blog-post-description">
+                                        <h5>Price : {{i.price}}</h5>
+                                        <p>Quantity : {{i.qty}}</p>
+                                        <p>Desc : {{i.desc}}</p>
+
+                                        <input type="hidden" class="form-control" name="pid" value="{{i.id}}" placeholder="Enter qty"><br>
+                                        <input type="hidden" class="form-control" name="price" value="{{i.price}}" placeholder="Enter qty"><br>
+                                        <button type="submit" class="btn btn-danger mb-2">Order Now</button>
+                                    </div>
+                                </center>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+            {% endfor %}
+            <!-- Blog-01 END -->
+
+            <!-- Blog-02 START -->
+
+            <!-- Blog-03 END -->
+        </div>
+    </div>
+</section>
+
+
+{% endblock %}

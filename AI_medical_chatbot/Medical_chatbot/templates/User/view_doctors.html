@@ -1,0 +1,64 @@
+{% extends 'User/common.html' %}
+{% load static %}
+{% block header %}
+
+
+<br><br><br><br><br>
+
+<section class="space-ptb">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 text-center">
+                <div class="section-title center-divider mb-5">
+                    <span>Team of professional</span>
+                    <h2>Book Your Doctors!</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            {% for i in view %}
+            <div class="col-xl-4 col-lg-5">
+                <div class="team-single">
+                    <div class="team-single-detail">
+                        <div class="team-single-img">
+                            <img class="img-fluid" src="/static/media/{{i.image}}" alt="">
+                        </div>
+                        <!-- <center> -->
+                        <ul class="list-unstyled pb-4">
+                            <li class="media d-flex">
+                                <span>Name:</span>
+                                <label>{{i.name}}</label>
+                            </li>
+                            <li class="media d-flex">
+                                <span>Specilization</span>
+                                <label>{{i.specialization}}</label>
+                            </li>
+                            <li class="media d-flex">
+                                <span>Email :</span>
+                                <label>{{i.email}}</label>
+                            </li>
+                            <li class="media d-flex">
+                                <span>Phone:</span>
+                                <label>{{i.phone}}</label>
+                            </li>
+
+                            <li class="media d-flex">
+                                <span>Address:</span>
+                                <label>{{i.address}}</label>
+                            </li><br>
+                            <a href="/book_doctor?did={{i.loginid_id}}" class="btn btn-outline-primary">Book Appointment</a>
+                            <!-- <a href="/reject_pharma?pid={{i.loginid_id}}" class="btn btn-outline-danger">Reject</a> -->
+                        </ul>
+                        <!-- </center> -->
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+
+{% endblock %}

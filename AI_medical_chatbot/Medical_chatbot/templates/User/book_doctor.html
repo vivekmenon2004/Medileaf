@@ -1,0 +1,60 @@
+{% extends 'User/common.html' %}
+{% load static %}
+{% block header %}
+
+<style>
+    #img{
+        width: 250px !important; 
+        margin-bottom: 20px;
+    }
+</style>
+
+<br><br><br><br>
+
+<section class="space-ptb">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-xl-7 col-lg-9 col-md-10">
+                <div class="login-form">
+                    <!-- Login form -->
+                    {% for i in view %}
+                    <form method="post">
+                        {% csrf_token %}
+                        <h3 class="mb-4 text-center text-primary"><b>Book Your Doctor </b></h3><br>
+                        <div class="row align-items-center">
+                            <center><img src="/static/media/{{i.image}}" id="img" alt=""></center><br><br>
+                            <div class="mb-3 col-md-12">
+                                <label for="">Booking Date</label>
+                                <input type="date" class="form-control" id="email" name="date" placeholder="Email">
+                            </div>
+                            <div class="mb-3 col-md-12">
+                                <label for="">Booking Time</label>
+                                <input type="time" class="form-control" id="email" name="time" placeholder="Email">
+                            </div>
+                            <div class="mb-3 col-md-12">
+                                
+                                <input type="text" class="form-control" id="inputPassword" name="desc"
+                                    placeholder="Description Issue">
+                            </div>
+
+                            <div class="mb-3 col-lg-12">
+                            </div>
+                            <div class="mb-3 col-sm-12 mb-0">
+                                <center>
+                                    <button type="submit" class="btn twitter-bg social-bg-hover d-block mb-3">Book
+                                        Now</button><br><br>
+                                   
+                                </center>
+                            </div>
+                        </div>
+                    </form>
+                    {% endfor %}
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+{% endblock %}

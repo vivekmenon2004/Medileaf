@@ -1,0 +1,973 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from themes.potenzaglobalsolutions.com/html/medileaf/index-03.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 17 Jan 2024 10:06:19 GMT -->
+
+<head>
+  <meta charset="utf-8">
+  <meta name="keywords" content="HTML5 Template" />
+  <meta name="description" content="Medileaf - Health and Medical HTML Template" />
+  <meta name="author" content="potenzaglobalsolutions.com" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Medileaf - Health and Medical HTML Template</title>
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="{% static 'images/favicon.icon' %}" />
+
+  <!-- Google Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&amp;display=swap"
+    rel="stylesheet">
+
+  <!-- CSS Global Compulsory (Do not remove)-->
+  <link rel="stylesheet" href="{% static 'css/font-awesome/all.min.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/flaticon/flaticon.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/bootstrap/bootstrap.min.css' %}" />
+
+  <!-- Page CSS Implementing Plugins (Remove the plugin CSS here if site does not use that feature)-->
+  <link rel="stylesheet" href="{% static 'css/select2/select2.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/datetimepicker/datetimepicker.min.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/owl-carousel/owl.carousel.min.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/magnific-popup/magnific-popup.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/swiper/swiper.min.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/animate/animate.min.css' %}" />
+
+  <!-- Template Style -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+
+</head>
+
+<body>
+
+  <!--=================================
+    header -->
+  <header class="header header-03 header-transparent header-sticky">
+    <div class="main-header">
+      <div class="container-fluid">
+        <nav class="navbar navbar-static-top navbar-expand-lg">
+          <a class="navbar-brand me-0" href="">
+            <img class="img-fluid" src="{% static 'images/logo-light.svg' %}" alt="logo">
+          </a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"><i
+              class="fas fa-align-left"></i></button>
+          <div class="navbar-collapse collapse">
+            <ul class="nav navbar-nav">
+              <li class="nav-item dropdown active">
+                <a class="nav-link" href="/" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false">Home</a>
+              </li>
+              <li class="dropdown nav-item">
+                <a class="nav-link" data-bs-toggle="dropdown">Registrations<i class="far fa-plus-square"></i></a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="/doctor_reg">Doctor</a></li>
+                  <li><a class="dropdown-item" href="/user_reg">User</a></li>
+                  <li><a class="dropdown-item" href="/pharmacist_reg">Pharmacist</a></li>
+                </ul>
+              </li>
+              <li class="dropdown nav-item">
+                <a href="/log" class="nav-link">Login<i class="far fa-plus-square"></i></a>
+               
+              </li>
+              
+            </ul>
+          </div>
+          <div class="add-listing d-none d-sm-block">
+            <a class="btn btn-white" href="/log"><i class="fa fa-address-book"></i>Login</a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!--=================================
+    header -->
+
+  <!--=================================
+    banner -->
+  <section class="slider-01 banner-03 bg-secondary position-relative">
+    <div id="main-slider" class="swiper-container">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide align-items-center d-flex space-pt">
+          <img class="img-fluid position-absolute banner-round-bg" src="{% static 'images/svg/18.svg' %}" alt=""
+            data-swiper-animation="fadeInUp" data-duration="1s" data-delay="0.1s">
+          <div class="swipeinner container position-relative">
+            <div class="row">
+              <div class="col-12 col-xl-7 col-lg-8 col-md-10">
+                <div class="banner-content position-relative">
+                  <div class="banner-img1 position-absolute" data-swiper-animation="bounceIn" data-duration="1s"
+                    data-delay="2.3s"><img class="img-fluid" src="{% static 'images/svg/14.svg' %}" alt=""></div>
+                  <div class="banner-img2 position-absolute" data-swiper-animation="bounceIn" data-duration="1s"
+                    data-delay="2.6s"><img class="img-fluid" src="{% static 'images/svg/15.svg' %}" alt=""></div>
+                  <div class="banner-img3 position-absolute" data-swiper-animation="bounceIn" data-duration="1s"
+                    data-delay="2.9s"><img class="img-fluid" src="{% static 'images/svg/16.svg' %}" alt=""></div>
+                  <div class="banner-img4 position-absolute" data-swiper-animation="bounceIn" data-duration="1s"
+                    data-delay="3.1s"><img class="img-fluid" src="{% static 'images/svg/17.svg' %}" alt=""></div>
+                  <h1 class="text-white" data-swiper-animation="fadeInLeft" data-duration="1s" data-delay="1s">Superior
+                    solutions that help you to shine.</h1>
+                  <p class="mb-5 text-white" data-swiper-animation="fadeInLeft" data-duration="1s" data-delay="1.7s">You
+                    can focus on your practice and your business. </p>
+                  <a class="btn btn-primary" href="appointment.html" data-swiper-animation="fadeInLeft"
+                    data-duration="1s" data-delay="2.2s">Make Appointment</a>
+                </div>
+              </div>
+              <div class="col-12 col-xl-5 col-lg-4">
+                <img class="position-absolute banner-bg2 d-none d-lg-block" data-swiper-animation="fadeInUp"
+                  data-duration="1s" data-delay="0.6s" src="{% static 'images/bg/03.png' %}" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide slide-02 align-items-center d-flex space-pt">
+          <img class="img-fluid position-absolute banner-round-bg" src="{% static 'images/svg/20.svg' %}" alt=""
+            data-swiper-animation="fadeInUp" data-duration="1s" data-delay="0.1s">
+          <div class="swipeinner container position-relative">
+            <div class="row">
+              <div class="col-12 col-xl-5 col-lg-4 ">
+                <img class="position-absolute banner-bg2 d-none d-lg-block" data-swiper-animation="fadeInUp"
+                  data-duration="1s" data-delay="0.6s" src="{% static 'images/bg/02.png' %}" alt="">
+              </div>
+              <div class="col-12 col-xl-7 col-lg-8 col-md-10">
+                <div class="banner-content position-relative text-end">
+                  <div class="banner-img1 position-absolute" data-swiper-animation="bounceIn" data-duration="1s"
+                    data-delay="2.3s"><img class="img-fluid" src="{% static 'images/svg/14.svg' %}" alt=""></div>
+                  <div class="banner-img2 position-absolute" data-swiper-animation="bounceIn" data-duration="1s"
+                    data-delay="2.6s"><img class="img-fluid" src="{% static 'images/svg/15.svg' %}" alt=""></div>
+                  <div class="banner-img3 position-absolute" data-swiper-animation="bounceIn" data-duration="1s"
+                    data-delay="2.9s"><img class="img-fluid" src="{% static 'images/svg/16.svg' %}" alt=""></div>
+                  <div class="banner-img4 position-absolute" data-swiper-animation="bounceIn" data-duration="1s"
+                    data-delay="3.2s"><img class="img-fluid" src="{% static 'images/svg/17.svg' %}" alt=""></div>
+                  <h1 class="text-white" data-swiper-animation="fadeInRight" data-duration="1s" data-delay="1s">Best
+                    outcome for every patient every time.</h1>
+                  <p class="mb-5 text-white" data-swiper-animation="fadeInRight" data-duration="1s" data-delay="1.7s">
+                    Achieving better health care one patient at a time. </p>
+                  <a class="btn btn-primary" href="#!" data-swiper-animation="fadeInRight" data-duration="1s"
+                    data-delay="2.2s">Discover more</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Pagination -->
+    <div class="swiper-button-prev" tabindex="0" role="button" aria-label="Previous slide"><i
+        class="fas fa-chevron-left"></i>
+    </div>
+    <div class="swiper-button-next" tabindex="0" role="button" aria-label="Next slide"><i
+        class="fas fa-chevron-right"></i></div>
+  </section>
+  <!--=================================
+    banner -->
+
+  <!--=================================
+    About -->
+  <section class="space-ptb position-relative">
+    <div class="container">
+      <div class="row">
+        <div class="col-xl-8 col-lg-12 col-md-12">
+          <div class="section-title left-divider">
+            <span>About our company</span>
+            <h2>Contributing to Society through Healthcare.</h2>
+            <div class="row">
+              <div class="col-lg-6 mb-4 mb-lg-0">
+                <h6 class="mb-0">Let us do the billing so you can focus on the healing.</h6>
+              </div>
+              <div class="col-lg-6">
+                <p class="mb-0">The first thing to remember about success is that it is a process – nothing more,
+                  nothing less.</p>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+              <div class="position-relative bg-overlay-black-50">
+                <img class="w-100" src="{% static 'images/about/06.jpg' %}" alt="">
+                <div class="popup-video">
+                  <a class="video-btn popup-icon popup-youtube" href="https://www.youtube.com/watch?v=aBoaCHKJKd8"><i
+                      class="fas fa-play fa-1x"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <ul class="list-unstyled">
+                <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Get the oars in the
+                  water and start rowing</li>
+                <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Introspection is the
+                  trick.</li>
+                <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Most people believe
+                  that success is difficult.</li>
+                <li class="d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Success is something of
+                  which we all want more.</li>
+              </ul>
+              <div class="pt-4 pt-md-5">
+                <img class="img-fluid me-3" src="{% static 'images/sign.png' %}" alt="">
+                <div class="author-text">
+                  <h5 class="text-primary">Alice Williams</h5>
+                  <p class="mb-0 text-secondary">Head of department</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-12 pt-4 pt-md-5">
+              <p class="mb-0">There is really no magic to it and it’s not reserved only for a select few people. As
+                such, success really has nothing to do with luck, coincidence or fate. It really comes down to
+                understanding the steps in the process and then executing on those steps.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4 position-relative">
+          <div class="stethoscope-img d-none d-xl-block mt-6">
+            <img class="img-fluid" src="{% static 'images/stethoscope.png' %}" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--=================================
+    About -->
+
+  <!--=================================
+    Service -->
+  <section class="choose-people bg-primary-half-lg">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-xl-9 col-md-10 text-center position-relative">
+          <div class="section-title center-divider mb-4 mb-md-0">
+            <span class="text-white">Our Medileaf services</span>
+            <h2 class="text-white mb-0">We Believe The Heart Of Healthcare Is Service To Others</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="space-pb mt-n5 mt-lg-n7">
+    <div class="container">
+      <div class="row g-0">
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-items feature-items-style-02">
+            <div class="feature-icon">
+              <i class="flaticon-ambulance"></i>
+            </div>
+            <div class="feature-content">
+              <h6>Fast Ambulance</h6>
+              <p class="mb-0">Willpower is a good start, but it’s very difficult to stay on track simply through
+                willpower.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-items feature-items-style-02">
+            <div class="feature-icon">
+              <i class="flaticon-tooth"></i>
+            </div>
+            <div class="feature-content">
+              <h6>Dental Specialist</h6>
+              <p class="mb-0">Positive pleasure-oriented goals are much more powerful motivators than negative
+                fear-based ones.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-items feature-items-style-02">
+            <div class="feature-icon">
+              <i class="flaticon-microscope"></i>
+            </div>
+            <div class="feature-content">
+              <h6>Modern Laboratory</h6>
+              <p class="mb-0">Give yourself the power of responsibility. Remind yourself the only thing stopping you is
+                yourself.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-items feature-items-style-02">
+            <div class="feature-icon">
+              <i class="flaticon-baby-boy"></i>
+            </div>
+            <div class="feature-content">
+              <h6>Children Center</h6>
+              <p class="mb-0">Remind yourself of someone you know who died suddenly and the fact that there is no
+                guarantee.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-items feature-items-style-02">
+            <div class="feature-icon">
+              <i class="flaticon-transfusion"></i>
+            </div>
+            <div class="feature-content">
+              <h6>Heart Surgery</h6>
+              <p class="mb-0">It really comes down to understanding the steps in the process and then executing on those
+                steps.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="feature-items feature-items-style-02">
+            <div class="feature-icon">
+              <i class="flaticon-liquid-soap"></i>
+            </div>
+            <div class="feature-content">
+              <h6>Care Advice</h6>
+              <p class="mb-0">Commitment – understanding the price and having the willingness to pay that price</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--=================================
+    Service -->
+
+  <!--=================================
+    Departments -->
+  <section>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 text-center">
+          <div class="section-title center-divider">
+            <span class="">Welcome to the</span>
+            <h2 class="mb-0">Every Department Of Health & Family Benefit.</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="space-pb overflow-hidden">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <!-- Tab-nav START -->
+          <ul class="nav nav-tabs nav-tabs-02 justify-content-center" id="myTab" role="tablist">
+            <li class="nav-item">
+              <a class="nav-link active" id="department01-tab" data-bs-toggle="tab" href="#department01" role="tab"
+                aria-controls="department01" aria-selected="false">Anesthetics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" id="departments02-tab" data-bs-toggle="tab" href="#departments02" role="tab"
+                aria-controls="departments02" aria-selected="true">Breast Screening</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" id="departments03-tab" data-bs-toggle="tab" href="#departments03" role="tab"
+                aria-controls="departments03" aria-selected="true">Gynaecology</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" id="departments04-tab" data-bs-toggle="tab" href="#departments04" role="tab"
+                aria-controls="departments04" aria-selected="true">Sexual Health</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" id="departments05-tab" data-bs-toggle="tab" href="#departments05" role="tab"
+                aria-controls="departments05" aria-selected="true">Hematology Departments</a>
+            </li>
+          </ul>
+          <!-- Tab-nav END -->
+
+          <!-- Tab-content START -->
+          <div class="tab-content  space-pt" id="myTabContent">
+            <!-- department01 START -->
+            <div class="tab-pane fade show active" id="department01" role="tabpanel" aria-labelledby="department01-tab">
+              <div class="row align-items-center">
+                <div class="col-lg-6 mb-lg-0 mb-4">
+                  <img class="img-fluid" src="{% static 'images/departments/10.jpg' %}" alt="">
+                </div>
+                <div class="col-lg-6 ps-3 ps-lg-4">
+                  <h3 class="mb-4">Superior solutions that help you to shine.</h3>
+                  <ul class="list-unstyled pb-4 pb-lg-5 pt-2 mb-0">
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Get the oars in the
+                      water and start rowing</li>
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Introspection is
+                      the trick.</li>
+                    <li class="d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Most people believe that
+                      success is difficult.</li>
+                  </ul>
+                  <p class="mb-4 mb-lg-5">For those of you who are serious about having more, doing more, giving more
+                    and being more, success is achievable with some understanding of what to do, some discipline around
+                    planning and execution of those plans and belief that you can achieve your desires.</p>
+                  <a class="btn btn-primary" href="#">View all Department</a>
+                </div>
+              </div>
+            </div>
+            <!-- department01 END -->
+
+            <!-- departments02-tab START -->
+            <div class="tab-pane fade" id="departments02" role="tabpanel" aria-labelledby="departments02-tab">
+              <div class="row align-items-center">
+                <div class="col-lg-6 mb-lg-0 mb-4">
+                  <img class="img-fluid" src="{% static 'images/departments/11.jpg' %}" alt="">
+                </div>
+                <div class="col-lg-6 ps-3 ps-lg-4">
+                  <h3 class="mb-4">Remarkable People. Remarkable Medicine.</h3>
+                  <ul class="list-unstyled pb-4 pb-lg-5 pt-2 mb-0">
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Get the oars in the
+                      water and start rowing</li>
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Introspection is
+                      the trick.</li>
+                    <li class="d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Most people believe that
+                      success is difficult.</li>
+                  </ul>
+                  <p class="mb-4 mb-lg-5">For those of you who are serious about having more, doing more, giving more
+                    and being more, success is achievable with some understanding of what to do, some discipline around
+                    planning and execution of those plans and belief that you can achieve your desires.</p>
+                  <a class="btn btn-primary" href="#">View all Department</a>
+                </div>
+              </div>
+            </div>
+            <!-- departments02-tab END -->
+
+            <!-- departments03-tab START -->
+            <div class="tab-pane fade" id="departments03" role="tabpanel" aria-labelledby="departments03-tab">
+              <div class="row align-items-center">
+                <div class="col-lg-6 mb-lg-3 mb-4">
+                  <img class="img-fluid" src="{% static 'images/departments/12.jpg' %}" alt="">
+                </div>
+                <div class="col-lg-6 ps-0 ps-lg-4">
+                  <h3 class="mb-4">Knowledge makes all the difference.</h3>
+                  <ul class="list-unstyled pb-4 pb-lg-5 pt-2 mb-0">
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Get the oars in the
+                      water and start rowing</li>
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Introspection is
+                      the trick.</li>
+                    <li class="d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Most people believe that
+                      success is difficult.</li>
+                  </ul>
+                  <p class="mb-4 mb-lg-5">For those of you who are serious about having more, doing more, giving more
+                    and being more, success is achievable with some understanding of what to do, some discipline around
+                    planning and execution of those plans and belief that you can achieve your desires.</p>
+                  <a class="btn btn-primary" href="#">View all Department</a>
+                </div>
+              </div>
+            </div>
+            <!-- departments03-tab END -->
+
+            <!-- departments04-tab START -->
+            <div class="tab-pane fade" id="departments04" role="tabpanel" aria-labelledby="departments04-tab">
+              <div class="row align-items-center">
+                <div class="col-lg-6 mb-lg-3 mb-4">
+                  <img class="img-fluid" src="{% static 'images/departments/13.jpg' %}" alt="">
+                </div>
+                <div class="col-lg-6 ps-0 ps-lg-4">
+                  <h3 class="mb-4">Dedication. Compassion. Innovation.</h3>
+                  <ul class="list-unstyled pb-4 pb-lg-5 pt-2 mb-0">
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Get the oars in the
+                      water and start rowing</li>
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Introspection is
+                      the trick.</li>
+                    <li class="d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Most people believe that
+                      success is difficult.</li>
+                  </ul>
+                  <p class="mb-4 mb-lg-5">For those of you who are serious about having more, doing more, giving more
+                    and being more, success is achievable with some understanding of what to do, some discipline around
+                    planning and execution of those plans and belief that you can achieve your desires.</p>
+                  <a class="btn btn-primary" href="#">View all Department</a>
+                </div>
+              </div>
+            </div>
+            <!-- departments04-tab END -->
+
+            <!-- departments05-tab START -->
+            <div class="tab-pane fade" id="departments05" role="tabpanel" aria-labelledby="departments05-tab">
+              <div class="row align-items-center">
+                <div class="col-lg-6 mb-lg-0 mb-4">
+                  <img class="img-fluid" src="{% static 'images/departments/14.jpg' %}" alt="">
+                </div>
+                <div class="col-lg-6 ps-3 ps-lg-4">
+                  <h3 class="mb-4">Curing patients and bills in one breath.</h3>
+                  <ul class="list-unstyled pb-4 pb-lg-5 pt-2 mb-0">
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Get the oars in the
+                      water and start rowing</li>
+                    <li class="mb-3 d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Introspection is
+                      the trick.</li>
+                    <li class="d-flex"><i class="far fa-plus-square pe-2 text-primary mt-1"></i>Most people believe that
+                      success is difficult.</li>
+                  </ul>
+                  <p class="mb-4 mb-lg-5">For those of you who are serious about having more, doing more, giving more
+                    and being more, success is achievable with some understanding of what to do, some discipline around
+                    planning and execution of those plans and belief that you can achieve your desires.</p>
+                  <a class="btn btn-primary" href="#">View all Department</a>
+                </div>
+              </div>
+            </div>
+            <!-- departments05-tab END -->
+          </div>
+          <!-- Tab-content END -->
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--=================================
+    Departments -->
+
+  <!--=================================
+    Counter -->
+  <section class="space-pt space-lg-pb bg-primary-half-lg">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 col-sm-6 text-center">
+          <div class="counter counter-02 pe-0 mb-lg-0">
+            <div class="counter-icon">
+              <i class="flaticon-hospital-bed"></i>
+            </div>
+            <div class="counter-content">
+              <span class="timer" data-to="1790" data-speed="10000">1790</span>
+              <label>We also know those epic stories, those modern-day legends surrounding.</label>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-sm-6 text-center">
+          <div class="counter counter-02 pe-0 mb-lg-0">
+            <div class="counter-icon">
+              <i class="flaticon-electrocardiogram"></i>
+            </div>
+            <div class="counter-content">
+              <span class="timer" data-to="245" data-speed="10000">245</span>
+              <label>We can look a bit further back in time to Albert Einstein or even further</label>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-sm-6 text-center">
+          <div class="counter counter-02 pe-0 mb-sm-0">
+            <div class="counter-icon">
+              <i class="flaticon-hospital"></i>
+            </div>
+            <div class="counter-content">
+              <span class="timer" data-to="491" data-speed="10000">491</span>
+              <label>I truly believe Augustine’s words are true and if you look at history you know it is true.</label>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-sm-6 text-center">
+          <div class="counter counter-02 pe-0 mb-0">
+            <div class="counter-icon">
+              <i class="flaticon-electrocardiogram-1"></i>
+            </div>
+            <div class="counter-content">
+              <span class="timer" data-to="1090" data-speed="10000">1090</span>
+              <label>Who realize only a small percentage of their potential. We all know people who live.</label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--=================================
+    Counter -->
+
+  <!--=================================
+    Appointment Form -->
+  <section class="space-pb mt-4 mt-md-5 mt-lg-n6 position-relative">
+    <div class="container">
+      <div class="appointment-form pb-lg-0 ps-lg-5">
+        <div class="row align-items-center pb-lg-0">
+          <div class="col-lg-5 mb-4 mb-lg-0 text-center order-lg-2 align-self-end">
+            <img class="img-fluid" src="{% static 'images/about/04.png' %}" alt="">
+          </div>
+          <div class="col-lg-7 order-lg-1">
+            <div class="section-title left-divider">
+              <span>Need a doctor?</span>
+              <h2>Make an appointment now!</h2>
+              <p>The sad thing is the majority of people have no clue about what they truly want. They have no clarity.
+              </p>
+            </div>
+            <form class="pe-lg-5">
+              <div class="row align-items-center">
+                <div class="form-group mb-3 col-md-6">
+                  <input type="text" class="form-control" id="first-name" placeholder="First Name">
+                </div>
+                <div class="form-group mb-3 col-md-6">
+                  <input type="text" class="form-control" id="last-name" placeholder="Last Name">
+                </div>
+                <div class="form-group mb-3 col-md-6">
+                  <input type="email" class="form-control" id="email" placeholder="Email">
+                </div>
+                <div class="form-group mb-3 col-md-6">
+                  <input type="text" class="form-control" id="phone" placeholder="Phone Number">
+                </div>
+                <div class="form-group mb-3 col-lg-12">
+                  <input type="text" class="form-control" id="address" placeholder="Address">
+                </div>
+                <div class="form-group mb-3 select-border col-md-4 ">
+                  <select class="form-control basic-select" id="city">
+                    <option value="City">City</option>
+                    <option value="New york">New york</option>
+                    <option value="Los Angeles">Los angeles</option>
+                    <option value="Chicago">Chicago</option>
+                    <option value="Assam">Mumbai</option>
+                    <option value="Assam">Delhi</option>
+                  </select>
+                </div>
+                <div class="form-group mb-3 select-border col-md-4">
+                  <select class="form-control basic-select" id="state">
+                    <option value="State">State</option>
+                    <option value="AL">New york</option>
+                    <option value="AK">California</option>
+                    <option value="AZ">Illinois</option>
+                    <option value="AR">Maharashtra</option>
+                    <option value="AR">Delhi</option>
+                  </select>
+                </div>
+                <div class="form-group mb-3 col-md-4">
+                  <input type="text" class="form-control" id="zip" placeholder="Zip">
+                </div>
+                <div class="form-group mb-3 col-md-6 datetimepickers">
+                  <label class="text-dark form-label ">Required Date</label>
+                  <div class="input-group date" id="datetimepicker-01" data-target-input="nearest">
+                    <input type="text" class="form-control datetimepicker-input" placeholder="Date"
+                      data-target="#datetimepicker-01">
+                    <div class="input-group-append d-flex" data-target="#datetimepicker-01"
+                      data-toggle="datetimepicker">
+                      <div class="input-group-text"><i class="far fa-calendar-alt"></i></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group mb-3 select-border col-md-6">
+                  <label class="text-dark form-label">Select Time</label>
+                  <div class="input-group date" id="datetimepicker-03" data-target-input="nearest">
+                    <input type="text" class="form-control datetimepicker-input" placeholder="Time"
+                      data-target="#datetimepicker-03" />
+                    <div class="input-group-append d-flex" data-target="#datetimepicker-03"
+                      data-toggle="datetimepicker">
+                      <div class="input-group-text"><i class="far fa-clock"></i></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group mb-3 col-sm-12">
+                  <button type="submit" class="btn btn-secondory d-grid">Submit</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--=================================
+    Appointment Form -->
+
+  <!--=================================
+    Blog -->
+  <section class="space-sm-pb">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="section-title center-divider text-center">
+            <span>Check out our</span>
+            <h2>Latest News & Blogs</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <!-- Blog-01 START -->
+        <div class="col-lg-4 col-md-6">
+          <div class="blog-post blog-post-02">
+            <div class="blog-post-image mb-2">
+              <img class="img-fluid" src="{% static 'images/blog/01.jpg' %}" alt="">
+            </div>
+            <div class="blog-post-content py-0">
+              <div class="blog-post-details">
+                <div class="blog-post-meta">
+                  <div class="blog-post-author">
+                    <span> By <a href="#">Alice Williams</a></span>
+                  </div>
+                  <div class="blog-post-time">
+                    <a href="#"><i class="fas fa-tags text-primary"></i>Covid 19 cases</a>
+                  </div>
+                </div>
+                <h6 class="blog-post-title"><a href="blog-detail.html">Coronavirus Disease 2020</a></h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Blog-01 END -->
+
+        <!-- Blog-02 START -->
+        <div class="col-lg-4 col-md-6">
+          <div class="blog-post blog-post-02">
+            <div class="blog-post-image mb-2">
+              <img class="img-fluid" src="{% static 'images/blog/02.jpg' %}" alt="">
+            </div>
+            <div class="blog-post-content py-0">
+              <div class="blog-post-details">
+                <div class="blog-post-meta">
+                  <div class="blog-post-author">
+                    <span> By <a href="#">Mellissa Doe</a></span>
+                  </div>
+                  <div class="blog-post-time">
+                    <a href="#"><i class="fas fa-tags text-primary"></i>Cancer cases</a>
+                  </div>
+                </div>
+                <h6 class="blog-post-title"><a href="blog-detail.html">Six Information Signs Of Cancer</a></h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Blog-02 END -->
+
+        <!-- Blog-03 START -->
+        <div class="col-lg-4 col-md-6">
+          <div class="blog-post blog-post-02">
+            <div class="blog-post-image mb-2">
+              <img class="img-fluid" src="{% static 'images/blog/03.jpg' %}" alt="">
+            </div>
+            <div class="blog-post-content py-0">
+              <div class="blog-post-details">
+                <div class="blog-post-meta">
+                  <div class="blog-post-author">
+                    <span> By <a href="#">Paul Flavius</a></span>
+                  </div>
+                  <div class="blog-post-time">
+                    <a href="#"> <i class="fas fa-tags text-primary"></i>Youth cases</a>
+                  </div>
+                </div>
+                <h6 class="blog-post-title"><a href="blog-detail.html">The Loveliness Of The Youth</a></h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Blog-03 END -->
+      </div>
+    </div>
+  </section>
+  <!--=================================
+    Blog -->
+
+  <!--=================================
+    Testimonial -->
+  <section class="space-pb">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-12">
+          <!-- Owl-carousel -->
+          <div class="owl-carousel testimonial" data-nav-arrow="false" data-items="1" data-md-items="1"
+            data-sm-items="1" data-xs-items="1" data-xx-items="1" data-space="0" data-autoheight="true"
+            style="background-image: url(/static/images/pattern.png);">
+
+            <!-- Testimonial-01 START -->
+            <div class="item">
+              <div class="testimonial-item">
+                <div class="testimonial-avatar">
+                  <img class="img-fluid rounded-circle" src="{% static 'images/avatar/09.jpg' %}" alt="">
+                </div>
+                <div class="testimonial-content">
+                  I have gotten at least 50 times the value from Medileaf. I will let my mum know about this, she could
+                  really make use of Medileaf! Wow what great service, I love it! Medileaf is the real deal!
+                </div>
+                <div class="testimonial-author">
+                  <div class="testimonial-name">
+                    <div class="testimonial-quote">
+                      <i class="flaticon-left-quote"></i>
+                    </div>
+                    <h6 class="mb-1">Alice Williams</h6>
+                    <span>- Mother.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Testimonial-01 END -->
+
+            <!-- Testimonial-02 START -->
+            <div class="item">
+              <div class="testimonial-item">
+                <div class="testimonial-avatar">
+                  <img class="img-fluid rounded-circle" src="{% static 'images/avatar/04.jpg' %}" alt="">
+                </div>
+                <div class="testimonial-content">
+                  We were treated like royalty. Needless to say we are extremely satisfied with the results. Thank you
+                  for making it painless, pleasant and most of all hassle free! It fits our needs perfectly.
+                </div>
+                <div class="testimonial-author">
+                  <div class="testimonial-name">
+                    <div class="testimonial-quote">
+                      <i class="flaticon-left-quote"></i>
+                    </div>
+                    <h6 class="mb-1">Felica Queen</h6>
+                    <span>- Cancer client.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Testimonial-02 END -->
+
+            <!-- Testimonial-03 START -->
+            <div class="item">
+              <div class="testimonial-item">
+                <div class="testimonial-avatar">
+                  <img class="img-fluid rounded-circle" src="{% static 'images/avatar/03.jpg' %}" alt="">
+                </div>
+                <div class="testimonial-content">
+                  We've seen amazing results already. Since I invested in Medileaf I made over 100,000 dollars profits.
+                  It's the perfect solution for our business. I was amazed at the quality of Medileaf.
+                </div>
+                <div class="testimonial-author">
+                  <div class="testimonial-name">
+                    <div class="testimonial-quote">
+                      <i class="flaticon-left-quote"></i>
+                    </div>
+                    <h6 class="mb-1">Paul Flavius</h6>
+                    <span>- Heather.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Testimonial-03 END -->
+
+            <!-- Testimonial-04 START -->
+            <div class="item">
+              <div class="testimonial-item">
+                <div class="testimonial-avatar">
+                  <img class="img-fluid rounded-circle" src="{% static 'images/avatar/05.jpg' %}" alt="">
+                </div>
+                <div class="testimonial-content">
+                  I love Medileaf. I have gotten at least 50 times the value from Medileaf. I STRONGLY recommend
+                  Medileaf to EVERYONE interested in running a successful online business!
+                </div>
+                <div class="testimonial-author">
+                  <div class="testimonial-name">
+                    <div class="testimonial-quote">
+                      <i class="flaticon-left-quote"></i>
+                    </div>
+                    <h6 class="mb-1">Harry Russell</h6>
+                    <span>- Surgery client.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Testimonial-04 END -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--=================================
+    Testimonial -->
+
+  <!--=================================
+    footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 col-md-6">
+          <a href="index.html" class="footer-logo"><img class="img-fluid" src="{% static 'images/logo.svg' %}"
+              alt=""></a>
+          <p>There’s nothing in this story to make us think he was dreaming about riches.</p>
+          <div class="social-icon mt-3 mt-md-5">
+            <ul>
+              <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+              <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+              <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+              <li><a href="#"><i class="fab fa-github"></i></a></li>
+              <li><a href="#"><i class="fab fa-dribbble"></i></a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mt-4 mt-md-0">
+          <h6 class="text-primary">Useful Links</h6>
+          <div class="footer-useful-List">
+            <ul class="list-unstyled mb-0">
+              <li><a href="about-us.html">About</a></li>
+              <li><a href="team.html">Team</a></li>
+              <li><a href="before-after.html">Before After</a></li>
+              <li><a href="cost-calculator.html">Cost Calculator</a></li>
+              <li><a href="working-hours.html">Working Hours</a></li>
+            </ul>
+            <ul class="list-unstyled mb-0">
+              <li><a href="appointment.html">Appointment</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="timetable.html">Timetable</a></li>
+              <li><a href="departments.html">Departments</a></li>
+              <li><a href="contact-us.html">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mt-4 mt-lg-0">
+          <h6 class="text-primary">Our Newsletter</h6>
+          <div class="footer-contact-info">
+            <ul class="list-unstyled mb-0">
+              <li><i class="fas fa-fw fa-map-marker-alt text-primary"></i><span>594 E. Whitemarsh Street Mchenry, IL
+                  60050</span></li>
+              <li><i class="fas fa-fw fa-phone-alt text-primary"></i><span>0123-456-789</span></li>
+            </ul>
+          </div>
+          <div class="footer-subscribe">
+            <p>Sign up to our newsletter to get the latest news and offers.</p>
+            <form>
+              <div class="form-group">
+                <input type="email" class="form-control" placeholder="Enter your email">
+              </div>
+              <button type="submit" class="btn btn-primary"><i class="far fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mt-4 mt-lg-0">
+          <h6 class="text-primary">Opening Hours</h6>
+          <div class="opening-time">
+            <ul class="list-unstyled">
+              <li><i class="far fa-clock pe-1 text-primary"></i> Mon - Tue<span class="float-end">08:30 - 18:30</span>
+              </li>
+              <li><i class="far fa-clock pe-1 text-primary"></i> Wed- Thu<span class="float-end">08:30 - 18:30</span>
+              </li>
+              <li><i class="far fa-clock pe-1 text-primary"></i> Friday<span class="float-end">08:30 - 18:30</span></li>
+              <li><i class="far fa-clock pe-1 text-primary"></i> Saturday<span class="float-end">08:30 - 18:30</span>
+              </li>
+              <li><i class="far fa-clock pe-1 text-primary"></i> Sunday<span class="float-end">09:30 - 15:30</span></li>
+              <li class="text-primary">Emergency<span class="float-end">24 hours</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center copyright text-md-start mb-3 mb-md-0">
+            <p class="mb-0"> &copy; Copyright <span id="copyright">
+                <script>document.getElementById('copyright').appendChild(document.createTextNode(new Date().getFullYear()))</script>
+              </span> <a href="index.html"> medileaf </a> All Rights Reserved</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <div class="">
+              <ul class="list-unstyled list-inline mb-0">
+                <li class="list-inline-item mb-0"><a href="terms-and-conditions.html">Terms & Conditions</a></li>
+                <li class="list-inline-item mb-0"><a href="#">FAQ</a></li>
+                <li class="list-inline-item"><a href="privacy-policy.html">Privacy Policy</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!--=================================
+    footer -->
+
+  <!--=================================
+    back to top-->
+  <a id="back-to-top" class="back-to-top" href="#"><i class="fas fa-angle-up"></i> </a>
+  <!--=================================
+    back to top-->
+
+  <!--=================================
+    Javascript -->
+
+  <!-- JS Global Compulsory (Do not remove)-->
+  <script src="{% static 'js/jquery-3.6.0.min.js' %}"></script>
+  <script src="{% static 'js/popper/popper.min.js' %}"></script>
+  <script src="{% static 'js/bootstrap/bootstrap.min.js' %}"></script>
+
+  <!-- Page JS Implementing Plugins (Remove the plugin script here if site does not use that feature)-->
+  <script src="{% static 'js/jquery.appear.js' %}"></script>
+  <script src="{% static 'js/counter/jquery.countTo.js' %}"></script>
+  <script src="{% static 'js/owl-carousel/owl.carousel.min.js' %}"></script>
+  <script src="{% static 'js/magnific-popup/jquery.magnific-popup.min.js' %}"></script>
+  <script src="{% static 'js/swiper/swiper.min.js' %}"></script>
+  <script src="{% static 'js/swiperanimation/SwiperAnimation.min.js' %}"></script>
+  <script src="{% static 'js/select2/select2.full.js' %}"></script>
+  <script src="{% static 'js/datetimepicker/moment.min.js' %}"></script>
+  <script src="{% static 'js/datetimepicker/datetimepicker.min.js' %}"></script>
+
+  <!-- Template Scripts (Do not remove)-->
+  <script src="{% static 'js/custom.js' %}"></script>
+</body>
+
+<!-- Mirrored from themes.potenzaglobalsolutions.com/html/medileaf/index-03.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 17 Jan 2024 10:06:23 GMT -->
+
+</html>
